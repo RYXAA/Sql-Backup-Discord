@@ -1,28 +1,127 @@
-# SQL Backup Discord Bot
+<div align="center">
 
-Modern Discord bot for automatic MySQL backup system.
+# 🚀 SQL Backup Discord Bot
 
+### Modern Discord Bot for Automatic MySQL Backup System
 
-## Features
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-20-green?style=for-the-badge&logo=node.js">
+  <img src="https://img.shields.io/badge/discord.js-v14-blue?style=for-the-badge&logo=discord">
+  <img src="https://img.shields.io/badge/MySQL-Database-orange?style=for-the-badge&logo=mysql">
+  <img src="https://img.shields.io/github/stars/RYXAA/Sql-Backup-Discord?style=for-the-badge">
+</p>
 
-- Automatic SQL Backup
-- ZIP Compression
-- Download Button
-- Auto Delete Old Backup
-- Beautiful Embed UI
+</div>
 
-## Tech Stack
+---
 
-- Node.js
-- discord.js v14
-- mysqldump
-- node-cron
+## ✨ Features
 
-## Installation
+* 📦 Automatic SQL Backup
+* 🗜️ ZIP Compression
+* 📥 Download Button
+* 🧹 Auto Delete Old Backup
+* 🎨 Beautiful Discord Embed
+* ⏰ Scheduled Backup System
+
+---
+
+## 📸 Preview
+
+<p align="center">
+  <img src="https://i.imgur.com/yourimage.png" width="700">
+</p>
+
+---
+
+# 🛠️ Tech Stack
+
+| Technology | Version |
+| ---------- | ------- |
+| Node.js    | v20+    |
+| discord.js | v14     |
+| MySQL      | Latest  |
+| node-cron  | Latest  |
+
+---
+
+# ⚡ Installation
 
 ```bash
 git clone https://github.com/RYXAA/Sql-Backup-Discord.git
-cd sqlbackup
+
+cd Sql-Backup-Discord
+
 npm install
+```
 
+---
 
+# 🔑 Environment Setup
+
+Rename:
+
+```bash
+.env.example -> .env
+```
+
+Example:
+
+```env
+TOKEN=
+CLIENT_ID=
+GUILD_ID=
+
+DB_HOST=
+DB_PORT=
+DB_USER=
+DB_PASS=
+DB_NAME=
+
+BACKUP_CHANNEL_ID=
+OWNER_ID=
+```
+
+---
+
+# ▶️ Start Bot
+
+```bash
+node .
+```
+
+---
+
+# 📂 Project Structure
+
+```bash
+commands/
+services/
+events/
+backups/
+index.js
+deploy-commands.js
+```
+
+---
+
+# 💡 Commands
+
+| Command | Description       |
+| ------- | ----------------- |
+| /backup | Create SQL Backup |
+| /ping   | Check Bot Ping    |
+
+---
+
+# 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+<div align="center">
+
+Made with ❤️ by RYXAA
+
+</div>
