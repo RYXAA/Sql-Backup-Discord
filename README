@@ -1,0 +1,25 @@
+# SQL Backup Discord Bot
+
+Modern Discord bot for automatic MySQL backup system.
+
+## Features
+
+- Automatic SQL Backup
+- ZIP Compression
+- Download Button
+- Auto Delete Old Backup
+- Beautiful Embed UI
+
+## Tech Stack
+
+- Node.js
+- discord.js v14
+- mysqldump
+- node-cron
+
+## Installation
+
+```bash
+git clone https://github.com/user/sqlbackup
+cd sqlbackup
+npm install
