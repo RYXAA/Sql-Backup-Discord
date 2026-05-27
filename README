@@ -2,6 +2,7 @@
 
 Modern Discord bot for automatic MySQL backup system.
 
+
 ## Features
 
 - Automatic SQL Backup
@@ -20,6 +21,8 @@ Modern Discord bot for automatic MySQL backup system.
 ## Installation
 
 ```bash
-git clone https://github.com/user/sqlbackup
+git clone https://github.com/RYXAA/Sql-Backup-Discord.git
 cd sqlbackup
 npm install
+
+
